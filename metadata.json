@@ -1,0 +1,5 @@
+{
+  "name": "SolarPro Mount Planner",
+  "description": "An advanced solar mounting system calculator and visualizer with AI-powered installation advice using Gemini.",
+  "requestFramePermissions": []
+}
